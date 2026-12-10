@@ -11,6 +11,18 @@
 
 ---
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ef7f6050-4f2d-4713-b47d-c5bc7b6151af" width="32%" alt="Screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/df275679-d26e-4ca9-971e-edf26d1fed76" width="32%" alt="Screenshot 2" />
+  <img src="https://github.com/user-attachments/assets/69d05a3e-e358-4d32-a84b-bc79076df742" width="32%" alt="Screenshot 3" />
+  <br />
+  <img src="https://github.com/user-attachments/assets/283d1f83-68ff-4fa0-bede-1a80e12c0918" width="32%" alt="Screenshot 4" />
+  <img src="https://github.com/user-attachments/assets/8aca38fc-f0d8-42c0-a901-0017cb6daae9" width="32%" alt="Screenshot 5" />
+  <img src="https://github.com/user-attachments/assets/b6753052-0547-409d-8a51-c8f0288d1cc0" width="32%" alt="Screenshot 6" />
+</p>
+
+---
+
 ## Содержание
 
 1. [Ключевые возможности](#1-ключевые-возможности)
