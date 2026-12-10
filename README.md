@@ -8,7 +8,9 @@
 **Anterio** (`v2.0.0`) is a 3D sandbox, architectural scene editor, non-Euclidean 4D-portal builder, and multiplayer platform written in **Rust** on **OpenGL 3.3 Core**.
 
 It combines fast, intuitive first-person 3D modeling, multithreaded physically based static light baking (Lightmap + GI + 3D light probes), real-time lighting and shadows (2-cascade CSM, colored stained-glass shadows, GPU Area Lights, multi-bounce planar mirrors), 10 isolated subspaces linked by seamless 4D portals, a cinematic camera system with `.mp4` video export, 3D mesh export (`.glb`, `.obj`, `.stl`), and encrypted multiplayer over direct UDP or Epic Online Services P2P/Relay—plus a dedicated headless CLI server.
+
 ---
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ef7f6050-4f2d-4713-b47d-c5bc7b6151af" width="32%" alt="Screenshot 1" />
   <img src="https://github.com/user-attachments/assets/df275679-d26e-4ca9-971e-edf26d1fed76" width="32%" alt="Screenshot 2" />
